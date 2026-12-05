@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 70 | 33 | 32 | 5 |
+| 71 | 33 | 33 | 5 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-11-22 | 1 |
 | 2026-11-23 | 1 |
 | 2026-11-26 | 1 |
-| 2026-12-05 | 1 |
+| 2026-12-05 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 39 | 56% |
-| String | 19 | 27% |
+| Array | 39 | 55% |
+| String | 20 | 28% |
 | Math | 16 | 23% |
-| Two Pointers | 13 | 19% |
+| Two Pointers | 13 | 18% |
 | Dynamic Programming | 12 | 17% |
-| Hash Table | 11 | 16% |
+| Hash Table | 11 | 15% |
 | Sorting | 10 | 14% |
+| Stack | 10 | 14% |
 | Bracket Sequences | 9 | 13% |
-| Stack | 9 | 13% |
 | Greedy | 8 | 11% |
 
 ## Topics
@@ -82,11 +82,11 @@ Contains topicwise list of solved problems.
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Shortest Path](Topics/shortest-path/) | 1 |
-| [Simulation](Topics/simulation/) | 6 |
+| [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 10 |
-| [Stack](Topics/stack/) | 9 |
-| [String](Topics/string/) | 22 |
+| [Stack](Topics/stack/) | 10 |
+| [String](Topics/string/) | 23 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 14 |
