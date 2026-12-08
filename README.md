@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 71 | 33 | 33 | 5 |
+| 72 | 33 | 34 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 51 |
+| 1 days | 9 days | 52 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-15 | 2 |
 | 2026-10-23 | 1 |
 | 2026-10-27 | 1 |
 | 2026-10-28 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-11-23 | 1 |
 | 2026-11-26 | 1 |
 | 2026-12-05 | 2 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 39 | 55% |
+| Array | 40 | 56% |
 | String | 20 | 28% |
-| Math | 16 | 23% |
+| Math | 16 | 22% |
 | Two Pointers | 13 | 18% |
 | Dynamic Programming | 12 | 17% |
 | Hash Table | 11 | 15% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 49 |
+| [Array](Topics/array/) | 50 |
 | [backtracking](Topics/backtracking/) | 0 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 4 |
@@ -76,7 +76,7 @@ Contains topicwise list of solved problems.
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Rolling Hash](Topics/rolling-hash/) | 1 |
