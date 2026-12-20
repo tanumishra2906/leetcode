@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 75 | 35 | 35 | 5 |
+| 76 | 35 | 36 | 5 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 55 |
+| 2 days | 9 days | 56 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-31 | 1 |
 | 2026-11-04 | 2 |
 | 2026-11-06 | 1 |
 | 2026-11-08 | 1 |
@@ -29,19 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-18 | 1 |
 | 2026-12-20 | 1 |
+| 2026-12-21 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 42 | 56% |
+| Array | 43 | 57% |
 | String | 22 | 29% |
 | Math | 16 | 21% |
-| Two Pointers | 14 | 19% |
+| Two Pointers | 14 | 18% |
 | Dynamic Programming | 12 | 16% |
-| Hash Table | 11 | 15% |
+| Hash Table | 11 | 14% |
+| Stack | 11 | 14% |
 | Sorting | 10 | 13% |
-| Stack | 10 | 13% |
 | Bracket Sequences | 9 | 12% |
 | Greedy | 8 | 11% |
 
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 55 |
+| [Array](Topics/array/) | 56 |
 | [backtracking](Topics/backtracking/) | 0 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 4 |
@@ -77,6 +77,7 @@ Contains topicwise list of solved problems.
 | [Matrix](Topics/matrix/) | 9 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Quicksort](Topics/quicksort/) | 1 |
@@ -87,7 +88,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 10 |
-| [Stack](Topics/stack/) | 10 |
+| [Stack](Topics/stack/) | 11 |
 | [String](Topics/string/) | 25 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Tree](Topics/tree/) | 2 |
