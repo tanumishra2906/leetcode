@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-19T20:48:59.047Z",
+  "updatedAt": "2026-12-20T20:19:04.081Z",
   "problems": [
     {
       "frontendId": "1",
@@ -732,6 +732,26 @@
           "path": "2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.java",
           "sha": "687f7a037f3a28548b0eed0db2deeb0078712e7e",
           "lastSyncedAt": "2026-10-19T21:58:40.789Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2104",
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "problemName": "2104-sum-of-subarray-ranges",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+      "folderPath": "2104-sum-of-subarray-ranges/",
+      "readmePath": "2104-sum-of-subarray-ranges/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2104-sum-of-subarray-ranges.java",
+          "path": "2104-sum-of-subarray-ranges/2104-sum-of-subarray-ranges.java",
+          "sha": "db06a5c8549bd4ab5bab77ea42460eb24a644a8d",
+          "lastSyncedAt": "2026-12-20T20:19:04.081Z"
         }
       ]
     },
