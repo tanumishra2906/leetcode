@@ -5,7 +5,7 @@
     "name": "Dynamic Programming",
     "tagId": "13"
   },
-  "updatedAt": "2026-12-18T19:09:26.900Z",
+  "updatedAt": "2026-12-21T18:57:28.402Z",
   "problems": [
     {
       "frontendId": "22",
@@ -224,6 +224,26 @@
           "path": "1621-number-of-sets-of-k-non-overlapping-line-segments/1621-number-of-sets-of-k-non-overlapping-line-segments.java",
           "sha": "91e3ec27b0cd629f5abbd6884cb75add2baf8477",
           "lastSyncedAt": "2026-09-16T19:23:58.337Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2060",
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "problemName": "2060-check-if-an-original-string-exists-given-two-encoded-strings",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/",
+      "folderPath": "2060-check-if-an-original-string-exists-given-two-encoded-strings/",
+      "readmePath": "2060-check-if-an-original-string-exists-given-two-encoded-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
+          "path": "2060-check-if-an-original-string-exists-given-two-encoded-strings/2060-check-if-an-original-string-exists-given-two-encoded-strings.java",
+          "sha": "c31f4617178bd2806f69bb274b8cc941935d0f21",
+          "lastSyncedAt": "2026-12-21T18:57:28.402Z"
         }
       ]
     },
