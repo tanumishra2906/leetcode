@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 76 | 35 | 36 | 5 |
+| 77 | 35 | 36 | 6 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 56 |
+| 3 days | 9 days | 57 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 2 |
 | 2026-11-06 | 1 |
 | 2026-11-08 | 1 |
 | 2026-11-12 | 1 |
@@ -29,21 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-18 | 1 |
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 57% |
-| String | 22 | 29% |
+| Array | 43 | 56% |
+| String | 23 | 30% |
 | Math | 16 | 21% |
 | Two Pointers | 14 | 18% |
-| Dynamic Programming | 12 | 16% |
+| Dynamic Programming | 13 | 17% |
 | Hash Table | 11 | 14% |
 | Stack | 11 | 14% |
 | Sorting | 10 | 13% |
 | Bracket Sequences | 9 | 12% |
-| Greedy | 8 | 11% |
+| Greedy | 8 | 10% |
 
 ## Topics
 
@@ -63,7 +63,7 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 6 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 18 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 19 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Game Theory](Topics/game-theory/) | 1 |
 | [Graph Theory](Topics/graph/) | 1 |
@@ -89,7 +89,7 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 10 |
 | [Stack](Topics/stack/) | 11 |
-| [String](Topics/string/) | 25 |
+| [String](Topics/string/) | 26 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
