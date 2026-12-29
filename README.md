@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 78 | 35 | 37 | 6 |
+| 79 | 35 | 37 | 7 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 58 |
+| 1 days | 9 days | 59 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-08 | 1 |
 | 2026-11-12 | 1 |
 | 2026-11-17 | 2 |
 | 2026-11-22 | 1 |
@@ -29,32 +28,34 @@ Contains topicwise list of solved problems.
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
 | 2026-12-25 | 1 |
+| 2026-12-30 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 55% |
+| Array | 44 | 56% |
 | String | 23 | 29% |
 | Math | 17 | 22% |
+| Dynamic Programming | 14 | 18% |
 | Two Pointers | 14 | 18% |
-| Dynamic Programming | 13 | 17% |
 | Hash Table | 11 | 14% |
 | Stack | 11 | 14% |
 | Sorting | 10 | 13% |
-| Bracket Sequences | 9 | 12% |
+| Bracket Sequences | 9 | 11% |
 | Greedy | 8 | 10% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 56 |
+| [Array](Topics/array/) | 58 |
 | [backtracking](Topics/backtracking/) | 0 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Binary Tree](Topics/binary-tree/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 5 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 6 |
+| [Bitmask](Topics/bitmask/) | 1 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 10 |
 | [Breadth-First Search](Topics/breadth-first-search/) | 3 |
@@ -63,10 +64,10 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Depth-First Search](Topics/depth-first-search/) | 7 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
-| [Dynamic Programming](Topics/dynamic-programming/) | 19 |
+| [Dynamic Programming](Topics/dynamic-programming/) | 20 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Game Theory](Topics/game-theory/) | 1 |
-| [Graph Theory](Topics/graph/) | 1 |
+| [Graph Theory](Topics/graph/) | 2 |
 | [Greedy](Topics/greedy/) | 8 |
 | [Hash Function](Topics/hash-function/) | 1 |
 | [Hash Table](Topics/hash-table/) | 13 |
@@ -91,6 +92,7 @@ Contains topicwise list of solved problems.
 | [Stack](Topics/stack/) | 11 |
 | [String](Topics/string/) | 26 |
 | [Suffix Array](Topics/suffix-array/) | 1 |
+| [Topological Sort](Topics/topological-sort/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 15 |
 | [Union-Find](Topics/union-find/) | 3 |
