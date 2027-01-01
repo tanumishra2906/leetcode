@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-11-25T19:30:13.848Z",
+  "updatedAt": "2027-01-01T19:14:32.697Z",
   "problems": [
     {
       "frontendId": "268",
@@ -24,6 +24,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "cf577d6ab3ac39cb1519d9f8714185f27a12379e",
           "lastSyncedAt": "2026-10-01T23:17:53.961Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "278",
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "problemName": "0278-first-bad-version",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+      "folderPath": "0278-first-bad-version/",
+      "readmePath": "0278-first-bad-version/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0278-first-bad-version.java",
+          "path": "0278-first-bad-version/0278-first-bad-version.java",
+          "sha": "c4638f0454c3f0ea4aac2f6384fa3aae67760a9b",
+          "lastSyncedAt": "2027-01-01T19:14:32.697Z"
         }
       ]
     },
